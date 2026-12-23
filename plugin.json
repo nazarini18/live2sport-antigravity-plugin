@@ -1,0 +1,18 @@
+{
+  "name": "live2sport-sports-data",
+  "displayName": "Live2Sport Sports Data & Bet Analytics",
+  "version": "1.0.0",
+  "description": "Live sports fixtures, TV broadcast channels, scores, 1,468-league bookmaker margin benchmarks, and zero-auth Bet Sanity & Parlay Reality checks across 27+ sports.",
+  "author": {
+    "name": "Live2Sport",
+    "url": "https://live2sport.com"
+  },
+  "homepage": "https://live2sport.com/sports-api.php",
+  "repository": "https://github.com/nazarini18/live2sport-antigravity-plugin",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "What football matches are on TV today and which channels broadcast them?",
+    "Compare bookmaker margin and upset rates in the Premier League vs Bundesliga",
+    "Check the fair no-vig odds and hidden vig on a 3-leg parlay at 1.85, 2.10, and 1.95"
+  ]
+}
